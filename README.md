@@ -19,4 +19,3 @@ Game designer and full-stack developer. Python, JavaScript/Node.js, vanilla web 
 - **Email:** testersoulja@gmail.com
 - **Telegram:** @TerTro
 - **GitHub:** https://github.com/TestSoulja
-- **VK:** https://vk.com/testersoulja
